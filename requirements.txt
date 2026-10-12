@@ -1,0 +1,18 @@
+# Pinned to the versions the project was tested with (Python 3.12).
+# Python 3.11+ is supported.
+numpy==2.4.4
+pandas==3.0.2
+scikit-learn==1.8.0
+lightgbm==4.7.0
+shap==0.53.0
+matplotlib==3.10.8
+seaborn==0.13.2
+joblib==1.5.3
+threadpoolctl==3.7.0
+streamlit==1.65.0
+pytest==9.1.1
+# Notebook execution (optional, for running the notebook)
+jupyter==1.1.1
+nbconvert==7.17.2
+nbformat==5.11.1
+ipykernel==7.4.0

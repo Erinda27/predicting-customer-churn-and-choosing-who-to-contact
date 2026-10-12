@@ -1,0 +1,178 @@
+{
+  "data_source": "churn_synthetic.csv",
+  "is_synthetic": true,
+  "raw_rows": 10000,
+  "cleaned_rows": 10000,
+  "churn_rate": 0.1986,
+  "split_sizes": {
+    "train": 6000,
+    "val": 2000,
+    "test": 2000
+  },
+  "assumptions": {
+    "offer_cost": 50.0,
+    "customer_value": 500.0,
+    "success_rate": 0.3,
+    "currency": "GBP"
+  },
+  "best_params": {
+    "min_samples_leaf": 20,
+    "max_leaf_nodes": 15,
+    "max_iter": 400,
+    "learning_rate": 0.01,
+    "l2_regularization": 0.0,
+    "class_weight": null
+  },
+  "cv_best_pr_auc": 0.3439607652711746,
+  "calibrated_used": true,
+  "brier": {
+    "uncalibrated": 0.1453717864309013,
+    "calibrated": 0.1449581320042382
+  },
+  "threshold": 0.335,
+  "validation_metrics": [
+    {
+      "model": "Majority-class baseline",
+      "threshold": 0.5,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "roc_auc": 0.5,
+      "pr_auc": 0.1985,
+      "brier": 0.1590977777777778,
+      "accuracy_secondary": 0.8015
+    },
+    {
+      "model": "Logistic regression",
+      "threshold": 0.5,
+      "precision": 0.30424242424242426,
+      "recall": 0.6322418136020151,
+      "f1": 0.41080196399345337,
+      "roc_auc": 0.6858692219091722,
+      "pr_auc": 0.34701447324863127,
+      "brier": 0.22142175492696295,
+      "accuracy_secondary": 0.64
+    },
+    {
+      "model": "Boosted (uncalibrated)",
+      "threshold": 0.5,
+      "precision": 0.5454545454545454,
+      "recall": 0.060453400503778336,
+      "f1": 0.10884353741496598,
+      "roc_auc": 0.707020526688781,
+      "pr_auc": 0.3706954035821898,
+      "brier": 0.1453717864309013,
+      "accuracy_secondary": 0.8035
+    },
+    {
+      "model": "Boosted (final)",
+      "threshold": 0.5,
+      "precision": 0.5277777777777778,
+      "recall": 0.04785894206549118,
+      "f1": 0.08775981524249422,
+      "roc_auc": 0.7104971629077091,
+      "pr_auc": 0.37948314331441135,
+      "brier": 0.1449581320042382,
+      "accuracy_secondary": 0.8025
+    }
+  ],
+  "test_metrics_at_threshold": {
+    "threshold": 0.335,
+    "precision": 0.4690721649484536,
+    "recall": 0.22921914357682618,
+    "f1": 0.3079526226734349,
+    "roc_auc": 0.6985391056755988,
+    "pr_auc": 0.3860250203695042,
+    "brier": 0.14498341723427313,
+    "accuracy_secondary": 0.7955
+  },
+  "test_metrics_default": {
+    "threshold": 0.5,
+    "precision": 0.5833333333333334,
+    "recall": 0.05289672544080604,
+    "f1": 0.09699769053117784,
+    "roc_auc": 0.6985391056755988,
+    "pr_auc": 0.3860250203695042,
+    "brier": 0.14498341723427313,
+    "accuracy_secondary": 0.8045
+  },
+  "test_strategies": [
+    {
+      "strategy": "Contact nobody",
+      "threshold": 1.01,
+      "n_contacted": 0,
+      "churners_reached": 0,
+      "churners_missed": 397,
+      "expected_value_model": 0.0,
+      "realised_value": 0.0
+    },
+    {
+      "strategy": "Contact everyone",
+      "threshold": 0.0,
+      "n_contacted": 2000,
+      "churners_reached": 397,
+      "churners_missed": 0,
+      "expected_value_model": -39763.60410451069,
+      "realised_value": -40450.0
+    },
+    {
+      "strategy": "Default threshold (0.50)",
+      "threshold": 0.5,
+      "n_contacted": 36,
+      "churners_reached": 21,
+      "churners_missed": 376,
+      "expected_value_model": 1288.3757788989776,
+      "realised_value": 1350.0
+    },
+    {
+      "strategy": "Optimal threshold (0.335)",
+      "threshold": 0.335,
+      "n_contacted": 194,
+      "churners_reached": 91,
+      "churners_missed": 306,
+      "expected_value_model": 2734.4501635487795,
+      "realised_value": 3950.0
+    }
+  ],
+  "gender_free_check": {
+    "pr_auc_with_gender": 0.37948314331441135,
+    "pr_auc_without_gender": 0.38038492861980777,
+    "expected_value_with_gender": 2563.1423095569326,
+    "threshold_with_gender": 0.335,
+    "expected_value_without_gender": 2433.772604132724,
+    "threshold_without_gender": 0.335
+  },
+  "top_shap_features": [
+    {
+      "feature": "Age",
+      "mean_abs_shap": 0.2994266992300451,
+      "direction_corr": 0.9486137005195454
+    },
+    {
+      "feature": "IsActiveMember",
+      "mean_abs_shap": 0.23890462726480693,
+      "direction_corr": -0.9676192116937
+    },
+    {
+      "feature": "CreditScore",
+      "mean_abs_shap": 0.2306037838803277,
+      "direction_corr": -0.9237770244288566
+    },
+    {
+      "feature": "NumOfProducts",
+      "mean_abs_shap": 0.2185476595430788,
+      "direction_corr": -0.21684470246665402
+    },
+    {
+      "feature": "Geography_Germany",
+      "mean_abs_shap": 0.21834162500111812,
+      "direction_corr": 0.9772180080681627
+    },
+    {
+      "feature": "Gender_Female",
+      "mean_abs_shap": 0.10550998207109268,
+      "direction_corr": 0.9208499524850574
+    }
+  ],
+  "break_even_probability": 0.3333333333333333
+}

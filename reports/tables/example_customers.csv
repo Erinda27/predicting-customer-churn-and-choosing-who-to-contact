@@ -1,0 +1,4 @@
+,churn_probability,CreditScore,Age,Tenure,Balance,NumOfProducts,EstimatedSalary,Geography,Gender,HasCrCard,IsActiveMember
+highest_risk,0.6307811945672358,582,68,3,96767.56,2,70269.86,Germany,Male,1,0
+borderline,0.38295144607868103,527,35,7,128975.46,1,83080.97,Germany,Female,1,0
+lowest_risk,0.03370107205883194,739,23,0,133153.91,2,80569.39,Spain,Male,1,1

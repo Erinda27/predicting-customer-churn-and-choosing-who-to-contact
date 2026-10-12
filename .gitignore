@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+*.egg-info/
+.venv/
+venv/
+
+# Data: never commit raw or generated datasets (check the Kaggle licence before sharing)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+data/synthetic/
+
+# Model artefacts (large or environment-specific). Regenerate with `python -m churn.train`.
+models/*
+!models/.gitkeep
+# Demo model trained on SYNTHETIC data only. Never commit a model trained on real customer data.
+!models/churn_model.joblib
+
+# Secrets and local settings
+.env
+.streamlit/secrets.toml
+
+# OS and editor
+.DS_Store
+.vscode/
+.idea/

@@ -1,0 +1,7 @@
+step,column,rows_affected,action,reason
+duplicate_customer_id,CustomerId,0,none found,CustomerId is the true unique key; a repeated ID is a duplicate record
+duplicate_feature_rows,all features,0,kept (reported only),"identical feature values can be legitimate; CustomerId, not features, identifies a record"
+drop_identifiers,"RowNumber, CustomerId, Surname",10000,column removed,identifiers carry no generalisable signal and can cause leakage
+target_validity,Exited,0,none found,a row without a valid 0/1 label cannot be used for training or evaluation
+zero_balance_note,Balance,3605,kept,"a zero balance is a real state (no deposit), not a recording error"
+missing_values,features,0,kept (imputed in pipeline),"imputation is fitted on training data only, to avoid leakage"

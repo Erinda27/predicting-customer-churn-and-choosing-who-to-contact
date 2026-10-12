@@ -1,0 +1,5 @@
+strategy,threshold,n_contacted,churners_reached,churners_missed,expected_value_model,realised_value
+Contact nobody,1.01,0,0,397,0.0,0.0
+Contact everyone,0.0,2000,397,0,-39763.60410451069,-40450.0
+Default threshold (0.50),0.5,36,21,376,1288.3757788989776,1350.0
+Optimal threshold (0.335),0.335,194,91,306,2734.4501635487795,3950.0
