@@ -1,5 +1,7 @@
 # Predicting Customer Churn and Choosing Who to Contact
 
+**Author:** Erinda Simakaj · **GitHub:** [@Erinda27](https://github.com/Erinda27)
+
 Predicts which bank customers are likely to leave, then answers the question that actually matters for the business: **which of them is a retention offer worth making to?**
 
 A false positive wastes the cost of an offer. A false negative loses a customer who could have been saved. Because the two errors cost different amounts, the decision threshold is chosen by **expected monetary value**, not by accuracy or a default 0.5 cut-off.
