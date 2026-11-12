@@ -220,7 +220,7 @@ The app shows churn probability, a risk band, the expected value of an offer and
 - **Association, not causation.** SHAP and permutation importance describe what the model relies on. Only an experiment can show that an action reduces churn.
 - **Before real use:** retrain on the bank's own data, then run an A/B test with a randomised holdout to measure the real offer success rate. Monitor calibration and contact volumes.
 
-## Interview talking points
+## Design decisions
 
 - **Why PR-AUC and not accuracy?** Only about 20% of customers churn. A model that flags nobody scores 80% accuracy and is useless (see the majority-class row). PR-AUC measures how well the model ranks the rare class. The decision itself is then judged in money.
 - **How were imbalance and leakage handled?** The split is stratified 60/20/20 and made before any fitting. All preprocessing sits in a pipeline fitted on training rows only, and identifiers are dropped. Hyperparameters were tuned by CV on training data, the threshold on validation, and the test set was scored once. For imbalance, class weights were part of the search (CV preferred none here), PR-AUC was the scoring metric, and the cost-based threshold was tuned rather than relying on 0.5. Probabilities were calibrated because the expected-value rule needs them to be accurate, not only well ranked.
