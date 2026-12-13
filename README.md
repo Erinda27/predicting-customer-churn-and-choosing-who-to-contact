@@ -2,7 +2,7 @@
 
 **Author:** Erinda Simakaj · **GitHub:** [@Erinda27](https://github.com/Erinda27)
 
-🚀 **[Live demo →](https://your-app-name.streamlit.app)** *(replace this link once deployed — instructions below)*
+🚀 **[Live demo →](https://predicting-customer-churn-and-choosing-who-to-contact-bmbjrvrg.streamlit.app)**
 
 ![CI](https://github.com/Erinda27/predicting-customer-churn-and-choosing-who-to-contact/actions/workflows/ci.yml/badge.svg)
 
