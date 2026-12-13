@@ -4,7 +4,8 @@
 
 🚀 **[Live demo →](https://predicting-customer-churn-and-choosing-who-to-contact-bmbjrvrg.streamlit.app)**
 
-![CI](https://github.com/Erinda27/predicting-customer-churn-and-choosing-who-to-contact/actions/workflows/ci.yml/badge.svg)
+[![CI](https://github.com/Erinda27/predicting-customer-churn-and-choosing-who-to-contact/actions/workflows/ci.yml/badge.svg)](https://github.com/Erinda27/predicting-customer-churn-and-choosing-who-to-contact/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 ![App screenshot showing sidebar sliders, customer input form, churn probability result and recommended action](assets/app_screenshot.png)
 
