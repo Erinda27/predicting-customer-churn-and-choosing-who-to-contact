@@ -1,0 +1,13 @@
+[server]
+# Disable file-watcher in production to reduce resource use
+fileWatcherType = "none"
+# Prevent embedding in iframes from other origins
+enableCORS = false
+enableXsrfProtection = true
+
+[browser]
+# Do not gather anonymous usage statistics
+gatherUsageStats = false
+
+[theme]
+base = "light"
